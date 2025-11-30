@@ -25,7 +25,7 @@ public class test_class1 {
 	@Test
 	public void m2() throws Exception {
 		Login ob =new Login(driver);
-		ob.setvalues("mithun555777@gmail.com", "Mithun123@");
+		ob.setvalues("dsda555777@gmail.com", "17yeuw");
 		ob.login();
 		ob.search();
 		ob.m4();
